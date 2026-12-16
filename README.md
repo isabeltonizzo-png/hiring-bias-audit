@@ -32,4 +32,4 @@ Simulated data, small sample (225 candidates, 75 qualified), and merit defined o
 
 ## Author
 **Isabel Tonizzo Rodriguez** – background in recruitment and personnel selection, now focusing on AI governance and responsible AI in HR.
-[LinkedIn](www.linkedin.com/in/isabel-tonizzo)
+[LinkedIn](https://www.linkedin.com/in/isabel-tonizzo)
